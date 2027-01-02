@@ -1,4 +1,4 @@
-VERSION=0.0.5
+VERSION=0.0.6
 all: check lint bench
 
 .PHONY: check lint bench
